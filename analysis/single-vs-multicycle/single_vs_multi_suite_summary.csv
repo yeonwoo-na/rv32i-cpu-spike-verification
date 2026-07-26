@@ -1,0 +1,6 @@
+﻿summary_group,test_count,single_avg_done_cycle,multi_avg_done_cycle,avg_cycle_ratio_multi_vs_single,single_all_pass,multi_all_pass
+isa_all,10,170.3,1067.3,6.267825,1,1
+control_isa,5,165.8,1028.4,6.208206,1,1
+memory_isa,2,177.0,1134.5,6.409111,1,1
+alu_isa,3,173.333,1087.333,6.273,1,1
+workloads,2,4860.5,30371.0,6.27025,1,1

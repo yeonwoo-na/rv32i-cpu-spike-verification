@@ -1,0 +1,11 @@
+suite,name,enabled,notes
+isa,00_lui_auipc,1,U-type coverage
+isa,01_jumps,1,JAL/JALR basic coverage
+isa,02_branches,1,branch basic coverage
+isa,03_load_store,1,load/store basic coverage
+isa,04_alu_imm,1,OP-IMM basic coverage
+isa,05_alu_reg,1,OP basic coverage
+isa,06_jumps_edges,1,JALR target-bit-clear and control-flow coverage
+isa,07_branch_matrix,1,taken and not-taken branch matrix coverage
+isa,08_load_store_edges,1,byte-lane and negative-offset memory coverage
+isa,09_alu_edges,1,shift-mask and signed-vs-unsigned ALU coverage

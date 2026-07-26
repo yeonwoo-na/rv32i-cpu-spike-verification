@@ -1,0 +1,11 @@
+﻿metric_key,metric_label,direction,category,included_in_pcp,plot_note
+isa_avg_done_cycle,ISA avg cycles,lower_better,simulation,1,benefit-normalized for PCP
+control_isa_avg_done_cycle,Control ISA avg cycles,lower_better,simulation,1,benefit-normalized for PCP
+memory_isa_avg_done_cycle,Memory ISA avg cycles,lower_better,simulation,1,benefit-normalized for PCP
+workload_avg_done_cycle,Workload avg cycles,lower_better,simulation,1,benefit-normalized for PCP
+est_fmax_mhz,Estimated Fmax (MHz),higher_better,synthesis,1,benefit-normalized for PCP
+slice_luts,Slice LUTs,lower_better,synthesis,1,benefit-normalized for PCP
+slice_registers,Slice Registers,lower_better,synthesis,1,benefit-normalized for PCP
+bram_tiles,BRAM tiles,lower_better,synthesis,1,benefit-normalized for PCP
+total_power_w,Total power (W),lower_better,synthesis,1,benefit-normalized for PCP
+wns_ns,WNS (ns),higher_better,synthesis,1,benefit-normalized for PCP

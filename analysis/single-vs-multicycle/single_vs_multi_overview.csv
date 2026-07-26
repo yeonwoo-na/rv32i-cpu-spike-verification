@@ -1,0 +1,3 @@
+﻿core,core_label,architecture_style,isa_pass_count,isa_total,workload_pass_count,workload_total,isa_avg_done_cycle,control_isa_avg_done_cycle,memory_isa_avg_done_cycle,alu_isa_avg_done_cycle,workload_avg_done_cycle,overall_avg_done_cycle,wns_ns,whs_ns,target_period_ns,est_fmax_mhz,slice_luts,slice_registers,slice_count,bram_tiles,total_power_w,dynamic_power_w,static_power_w
+singlecycle,Single-cycle,single-cycle,10,10,2,2,170.3,165.8,177.0,173.333,4860.5,952.0,-8.569,0.278,10.0,53.853196,2692,37,752,0,0.097,0.025,0.072
+multicycle,Multi-cycle,multi-cycle,10,10,2,2,1067.3,1028.4,1134.5,1087.333,30371.0,5951.25,1.02,0.037,10.0,111.358575,960,339,273,4,0.12,0.048,0.072

@@ -1,0 +1,10 @@
+suite,name,enabled,notes
+workloads,trapezoid,1,algorithm workload
+workloads,bisection,1,algorithm workload
+isa,00_lui_auipc,1,U-type coverage
+isa,01_jumps,1,JAL/JALR coverage
+isa,02_branches,1,branch coverage
+isa,03_load_store,1,load/store coverage
+isa,04_alu_imm,1,OP-IMM coverage
+isa,05_alu_reg,1,OP coverage
+isa,06_fence,1,fence coverage

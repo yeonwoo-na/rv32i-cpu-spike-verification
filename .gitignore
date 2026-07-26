@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+build/
+out/
+outputs/
+*.elf
+*.bin
+*.dump
+*.log
+*.wdb
+*.jou
+.Xil/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc

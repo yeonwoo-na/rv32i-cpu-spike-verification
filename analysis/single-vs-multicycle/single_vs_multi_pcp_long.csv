@@ -1,0 +1,21 @@
+﻿core,core_label,metric_key,metric_label,category,direction,raw_value,normalized_0_to_1,benefit_normalized_0_to_1
+singlecycle,Single-cycle,isa_avg_done_cycle,ISA avg cycles,simulation,lower_better,170.3,0.0,1.0
+singlecycle,Single-cycle,control_isa_avg_done_cycle,Control ISA avg cycles,simulation,lower_better,165.8,0.0,1.0
+singlecycle,Single-cycle,memory_isa_avg_done_cycle,Memory ISA avg cycles,simulation,lower_better,177.0,0.0,1.0
+singlecycle,Single-cycle,workload_avg_done_cycle,Workload avg cycles,simulation,lower_better,4860.5,0.0,1.0
+singlecycle,Single-cycle,est_fmax_mhz,Estimated Fmax (MHz),synthesis,higher_better,53.853196,0.0,0.0
+singlecycle,Single-cycle,slice_luts,Slice LUTs,synthesis,lower_better,2692.0,1.0,0.0
+singlecycle,Single-cycle,slice_registers,Slice Registers,synthesis,lower_better,37.0,0.0,1.0
+singlecycle,Single-cycle,bram_tiles,BRAM tiles,synthesis,lower_better,0.0,0.0,1.0
+singlecycle,Single-cycle,total_power_w,Total power (W),synthesis,lower_better,0.097,0.0,1.0
+singlecycle,Single-cycle,wns_ns,WNS (ns),synthesis,higher_better,-8.569,0.0,0.0
+multicycle,Multi-cycle,isa_avg_done_cycle,ISA avg cycles,simulation,lower_better,1067.3,1.0,0.0
+multicycle,Multi-cycle,control_isa_avg_done_cycle,Control ISA avg cycles,simulation,lower_better,1028.4,1.0,0.0
+multicycle,Multi-cycle,memory_isa_avg_done_cycle,Memory ISA avg cycles,simulation,lower_better,1134.5,1.0,0.0
+multicycle,Multi-cycle,workload_avg_done_cycle,Workload avg cycles,simulation,lower_better,30371.0,1.0,0.0
+multicycle,Multi-cycle,est_fmax_mhz,Estimated Fmax (MHz),synthesis,higher_better,111.358575,1.0,1.0
+multicycle,Multi-cycle,slice_luts,Slice LUTs,synthesis,lower_better,960.0,0.0,1.0
+multicycle,Multi-cycle,slice_registers,Slice Registers,synthesis,lower_better,339.0,1.0,0.0
+multicycle,Multi-cycle,bram_tiles,BRAM tiles,synthesis,lower_better,4.0,1.0,0.0
+multicycle,Multi-cycle,total_power_w,Total power (W),synthesis,lower_better,0.12,1.0,0.0
+multicycle,Multi-cycle,wns_ns,WNS (ns),synthesis,higher_better,1.02,1.0,1.0

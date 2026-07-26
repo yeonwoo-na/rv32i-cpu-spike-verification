@@ -1,0 +1,3 @@
+name,source,lang,result_words,timeout_cycles,notes
+trapezoid,trapezoid.c,c,16,20000000,algorithm workload
+bisection,bisection.c,c,16,20000000,algorithm workload

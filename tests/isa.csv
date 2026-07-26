@@ -1,0 +1,11 @@
+name,source,lang,result_words,timeout_cycles,notes
+00_lui_auipc,00_lui_auipc.S,asm,32,20000000,U-type coverage
+01_jumps,01_jumps.S,asm,32,20000000,JAL/JALR basic coverage
+02_branches,02_branches.S,asm,32,20000000,branch basic coverage
+03_load_store,03_load_store.S,asm,32,20000000,load/store basic coverage
+04_alu_imm,04_alu_imm.S,asm,32,20000000,OP-IMM basic coverage
+05_alu_reg,05_alu_reg.S,asm,32,20000000,OP basic coverage
+06_jumps_edges,06_jumps_edges.S,asm,32,20000000,JALR target-bit-clear and control-flow coverage
+07_branch_matrix,07_branch_matrix.S,asm,32,20000000,taken and not-taken branch matrix coverage
+08_load_store_edges,08_load_store_edges.S,asm,32,20000000,byte-lane and negative-offset memory coverage
+09_alu_edges,09_alu_edges.S,asm,32,20000000,shift-mask and signed-vs-unsigned ALU coverage

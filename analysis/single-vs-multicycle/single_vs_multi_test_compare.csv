@@ -1,0 +1,13 @@
+﻿suite,test,group_label,single_pass,single_done_cycle,single_trace_rows,single_result_words,single_mismatch_words,single_hw_rows,multi_pass,multi_done_cycle,multi_trace_rows,multi_result_words,multi_mismatch_words,multi_hw_rows,both_pass,cycle_delta_multi_minus_single,cycle_ratio_multi_vs_single,trace_delta_multi_minus_single,trace_ratio_multi_vs_single
+isa,00_lui_auipc,control_isa,1,156,157,32,0,32,1,974,975,32,0,32,1,818,6.24359,818,6.210191
+isa,01_jumps,control_isa,1,154,155,32,0,32,1,961,962,32,0,32,1,807,6.24026,807,6.206452
+isa,02_branches,control_isa,1,163,164,32,0,32,1,1012,1013,32,0,32,1,849,6.208589,849,6.176829
+isa,03_load_store,memory_isa,1,181,182,32,0,32,1,1164,1165,32,0,32,1,983,6.430939,983,6.401099
+isa,04_alu_imm,alu_isa,1,174,175,32,0,32,1,1092,1093,32,0,32,1,918,6.275862,918,6.245714
+isa,05_alu_reg,alu_isa,1,178,179,32,0,32,1,1117,1118,32,0,32,1,939,6.275281,939,6.24581
+isa,06_jumps_edges,control_isa,1,156,157,32,0,32,1,974,975,32,0,32,1,818,6.24359,818,6.210191
+isa,07_branch_matrix,control_isa,1,200,201,32,0,32,1,1221,1222,32,0,32,1,1021,6.105,1021,6.079602
+isa,08_load_store_edges,memory_isa,1,173,174,32,0,32,1,1105,1106,32,0,32,1,932,6.387283,932,6.356322
+isa,09_alu_edges,alu_isa,1,168,169,32,0,32,1,1053,1054,32,0,32,1,885,6.267857,885,6.236686
+workloads,bisection,workload,1,6611,6612,16,0,16,1,41054,41055,16,0,16,1,34443,6.209953,34443,6.209165
+workloads,trapezoid,workload,1,3110,3111,16,0,16,1,19688,19689,16,0,16,1,16578,6.330547,16578,6.328833
